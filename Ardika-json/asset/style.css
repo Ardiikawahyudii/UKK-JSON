@@ -1,0 +1,334 @@
+        body {
+            font-family: 'Poppins', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif !important;
+            font-weight: 600;
+            margin: 0;
+            background-position: center;
+            background-size: cover;
+            background-repeat: no-repeat;
+        }
+
+        b {
+            color: #093d7c;
+        }
+
+        .m-l {
+            margin-left: 250px;
+        }
+
+        .m-t {
+            margin-top: 180px;
+        }
+
+        /* HEADER */
+        .header {
+            /* background: #08264A; */
+            background: linear-gradient(135deg, #1b3684 0%, #111827 100%);
+            color: #fff;
+            padding: 45px;
+            text-align: center;
+            position: fixed;
+            top: 0%;
+            right: 0%;
+            left: 0%;
+            z-index: 1;
+        }
+
+        /* SIDEBAR */
+        .sidebar {
+            width: 250px;
+            background: linear-gradient(135deg, #1c3b93 0%, #111827 100%);
+            height: 100vh;
+            position: fixed;
+            color: #fff;
+            padding-top: 20px;
+            top: 0;
+            z-index: 2;
+        }
+
+        .sidebar li a {
+            text-decoration: none;
+            transition: all 0.4s;
+            position: relative;
+            display: block;
+            overflow: hidden;
+            z-index: 1;
+        }
+
+        .sidebar li a:hover {
+            background-color: #2b70b477;
+        }
+
+        .sidebar li a::after {
+            content: "";
+            position: absolute;
+            width: 0;
+            height: 100%;
+            background: #2b70b4;
+            left: 0;
+            top: 0;
+            transition: all 0.4s;
+            z-index: -1;
+        }
+
+        .sidebar li a:hover::after {
+            width: 100%;
+        }
+
+        .sidebar .nav-link {
+            font-weight: 600;
+            color: #fff;
+            border-left: 5px solid transparent;
+            padding: 10px 15px;
+        }
+
+        .sidebar .nav-link:hover {
+            font-weight: bold;
+            color: #ffffff;
+            border-left: 5px solid #ffffff;
+            transform: translateX(5px);
+            transition: 0.3s;
+        }
+
+        .multimedia a {
+            text-decoration: none;
+            transition: all 0.4s;
+            position: relative;
+            display: block;
+            overflow: hidden;
+            z-index: 1;
+        }
+
+        .multimedia a:hover {
+            background-color: #2b70b477;
+        }
+
+        .multimedia a::after {
+            content: "";
+            position: absolute;
+            width: 0;
+            height: 100%;
+            background: #8b8b8b !important;
+            left: 0;
+            top: 0;
+            transition: all 0.4s;
+            z-index: -1;
+        }
+
+        .multimedia a:hover::after {
+            width: 100%;
+        }
+
+        .multimedia .navigation-link {
+            font-weight: 600;
+            color: #fff;
+            border-left: 5px solid transparent;
+            padding: 10px 15px;
+            /* border-radius: 10px; */
+        }
+
+        .multimedia .navigation-link:hover {
+            background-color: #afafaf;
+            color: #ffffff;
+            border-left: 5px solid #ffffff;
+            transform: translateX(5px);
+            transition: 0.3s;
+        }
+
+        
+
+        /* CARD HOME*/
+        .stat-section-title {
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 1.5rem;
+        }
+
+        /* Styling Dasar Card Statistik */
+        .stat-card {
+            border: none;
+            /*Menghilangkan border default Bootstrap */
+            border-radius: 15px;
+            /* Sudut melengkung besar */
+            box-shadow: 0 10px 15px rgba(0, 0, 0, 0.215);
+            /* Bayangan sangat halus */
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            /* Efek transisi halus */
+            height: 100%;
+            /* Memastikan semua card sama tinggi */
+        }
+
+        /* Efek Hover (Melayang) */
+        .stat-card:hover {
+            transform: translateY(-5px);
+            /* Card naik sedikit */
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+            /* Bayangan lebih tegas */
+        }
+
+        /* Container untuk Ikon */
+        .icon-box {
+            width: 60px;
+            height: 60px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            margin-right: 1rem;
+        }
+
+
+        /* --- VARIASI WARNA AKSEN (PASTEL) --- */
+
+        /* Biru (Total Buku) */
+        .bg-light-blue {
+            background-color: #e0f2fe;
+            color: #0369a1;
+        }
+
+        .border-light-blue {
+            border: 4px solid #0369a1 !important;
+            /* Border biru untuk card Total Buku */
+        }
+
+        /* Hijau (Total Kategori) */
+        .bg-light-green {
+            background-color: #d1fae5;
+            color: #059669;
+        }
+
+        .border-light-green {
+            border: 4px solid #059669 !important;
+            /* Border hijau untuk card Total Kategori */
+        }
+
+        /* Oranye (Total Penerbit) */
+        .bg-light-orange {
+            background-color: #ffedd5;
+            color: #ea580c;
+        }
+
+        .border-light-orange {
+            border: 4px solid #ea580c !important;
+            /* Border oranye untuk card Total Penerbit */
+        }
+
+        /* Merah (Penerbit Terbanyak) */
+        .bg-light-red {
+            background-color: #fee2e2;
+            color: #dc2626;
+        }
+
+        .border-light-red {
+            border: 4px solid #dc2626 !important;
+            /* Border merah untuk card Penerbit Terbanyak */
+        }
+
+        /* BOOK GRID */
+        .book-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 20px;
+            width: 100%;
+            padding-top: 20px;
+            /* margin-top: 150px; */
+            justify-content: center;
+        }
+
+        .book-card {
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.103);
+            padding: 4px;
+            transition: transform 0.5s ease;
+        }
+
+        .book-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .book-card img {
+            width: 100%;
+            height: 335px;
+            border-radius: 10px;
+        }
+
+        .book-card .book-title {
+            margin-left: 10px;
+            margin-top: 10px;
+        }
+
+        .book-card .book-info {
+            margin-left: 10px;
+        }
+
+        .book-card .book-info p {
+            margin-bottom: 4px;
+        }
+
+        /* STYLE MODAL */
+        .modal-content {
+            border: none !important;
+            border-radius: 18px !important;
+            overflow: hidden !important;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15) !important;
+        }
+
+        .modal-header {
+            background: linear-gradient(135deg, #1b8420 0%, #024706 100%) !important;
+            color: white !important;
+            border-bottom: none !important;
+            padding: 18px 24px !important;
+        }
+
+        .modal-header.edit-header {
+            background: linear-gradient(135deg, #ffdf7e, #f0b400) !important;
+            color: #212529 !important;
+        }
+
+        .modal-header.delete-header {
+            background: linear-gradient(135deg, #ff6272, #921925) !important;
+            color: white !important;
+        }
+
+        .modal-header .btn-close {
+            filter: brightness(0) invert(1) !important;
+        }
+
+        .modal-body {
+            padding: 24px !important;
+        }
+
+        .modal-footer {
+            border-top: none !important;
+            padding: 16px 24px 24px !important;
+        }
+
+        .modal-body .form-control,
+        .modal-body .form-select {
+            border-radius: 12px !important;
+            padding: 10px 14px !important;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1) !important;
+        }
+
+        .modal-footer .btn {
+            border-radius: 10px !important;
+            padding: 8px 18px !important;
+        }
+
+        /* CARD KATEGORI */
+        .stat-kategori {
+            border: none !important;
+            box-shadow: 0 8px 15px rgba(0, 0, 0, 0.095) !important;
+            /* Bayangan sangat halus */
+            transition: transform 0.3s ease, box-shadow 0.3s ease ;
+            /* Efek transisi halus */
+        }
+
+        .stat-kategori:hover {
+            transform: translateY(-10px);
+            /* Card naik sedikit */
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.153) !important;
+            /* Bayangan lebih tegas */
+        }

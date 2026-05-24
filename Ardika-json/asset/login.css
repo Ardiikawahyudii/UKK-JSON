@@ -1,0 +1,22 @@
+  body{
+    font-family: 'Poppins', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif !important;
+    background: linear-gradient(135deg, #1c3b93 0%, #111827 100%);
+    /* background-image: url(asset/home3.png); */
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }  
+  
+  .login-box {
+    width: 400px;
+    margin: auto;
+    padding: 20px;
+    background: white;
+    border-radius: 20px;
+    border: 2px solid #fff;
+    box-shadow: 0 0 10px #9aceff;
+}

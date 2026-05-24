@@ -1,0 +1,65 @@
+[
+    {
+        "kode_buku": "AK00",
+        "nama_buku": "Akuntansi",
+        "kategori": "Produktif",
+        "penerbit": "Adinda Natasya",
+        "tahun_terbit": "2019"
+    },
+    {
+        "kode_buku": "DP00",
+        "nama_buku": "Dunia Peri",
+        "kategori": "Novel",
+        "penerbit": "Krishna Ermawan",
+        "tahun_terbit": "2025"
+    },
+    {
+        "kode_buku": "AK01",
+        "nama_buku": "Dasar Akuntansi",
+        "kategori": "Produktif",
+        "penerbit": "Adinda Natasya",
+        "tahun_terbit": "2022"
+    },
+    {
+        "kode_buku": "PH02",
+        "nama_buku": "Dasar Perhotelan di Era DIgital",
+        "kategori": "Produktif",
+        "penerbit": "Dika Praditya Saputra",
+        "tahun_terbit": "2025"
+    },
+    {
+        "kode_buku": "RPL01",
+        "nama_buku": "Dasar Programming",
+        "kategori": "Produktif",
+        "penerbit": "Ardika wahyudii",
+        "tahun_terbit": "2024"
+    },
+    {
+        "kode_buku": "IPS01",
+        "nama_buku": "Ilmu Pengetahuan Sosial 1",
+        "kategori": "Pendidikan",
+        "penerbit": "Cahyo Subidin",
+        "tahun_terbit": "2019"
+    },
+    {
+        "kode_buku": "KMJ",
+        "nama_buku": "Kerajaan Maja Pahit",
+        "kategori": "Sejarah",
+        "penerbit": "R.Agung Kusuma",
+        "tahun_terbit": "2020"
+    },
+    {
+        "kode_buku": "JJK02",
+        "nama_buku": "Jujutsu Kaisen",
+        "kategori": "Komik",
+        "penerbit": "Gege Akutami",
+        "tahun_terbit": "2021"
+    },
+    {
+        "kode_buku": "IPA01",
+        "nama_buku": "Ilmu Pengetahuan Alam",
+        "kategori": "Pendidikan",
+        "penerbit": "Ardika wahyudii",
+        "tahun_terbit": "2019"
+    }
+]
